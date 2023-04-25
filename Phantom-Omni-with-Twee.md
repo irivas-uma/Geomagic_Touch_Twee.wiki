@@ -10,3 +10,7 @@ roslaunch omni_common omni_twee.launch
  * /phantom/state [omni_msgs/OmniState]
  * /phantom/twee [omni_msgs/Twee]
  * /rosout [rosgraph_msgs/Log]
+
+### Twee message
+int32 twee_button
+int32 twee_angle
