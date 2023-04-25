@@ -1,6 +1,6 @@
 ### To launch
 ```bash
-roslaunch urx_driver init.launch
+roslaunch omni_common omni_state.launch
 ```
 
 ### Publications
