@@ -13,7 +13,11 @@ roslaunch omni_common omni_twee.launch
 
 ### Twee message
 int32 twee_button<br>
-int32 twee_angle
+int32 twee_angle<br>
+int32 twee_opening
 
-Notas: twee_angle está entre 42 (mínimo) y 60 (máximo)
-El ángulo solo se actualiza cuando no se presiona el botón. 
+* twee_angle is between 42 (min) and 60 (max). 
+* twee_opening is between 0 and 100. 
+Note: Angle is only updated when twee_button = 0.
+
+
